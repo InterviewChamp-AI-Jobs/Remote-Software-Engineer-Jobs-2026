@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote software engineering roles, from employers' own career pages. **4,484 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote software engineering roles, from employers' own career pages. **4,487 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 4,484, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
+👉 **See all 4,487, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,12 +32,12 @@ Remote software engineering roles, from employers' own career pages. **4,484 are
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Forward Deployed Engineer](https://interviewchamp.ai/jobs/clera-forward-deployed-engineer-bc8e6c82-050c-45b4-a92e-e25c7773d51d?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote |  | Nov 28 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Aerothermal Engineer - Vehicle](https://interviewchamp.ai/jobs/clera-senior-aerothermal-engineer-vehicle-14aaec6b-e576-403e-84a1-cfc772a63a8d?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Los Angeles (Remote) | Remote | $170k–$220k | Nov 28 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founding Forward Deployed Engineer](https://interviewchamp.ai/jobs/clera-founding-forward-deployed-engineer-d85752f4-94d1-43af-acfa-562bd201cd77?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote | $130k–$215k | Nov 28 |
 | **[Walrusfi](https://jobs.ashbyhq.com/walrusfi)** | **[Senior Software Engineer (Full Stack)](https://interviewchamp.ai/jobs/walrusfi-senior-software-engineer-full-stack-aa6fd41d-bdbd-4e88-bf32-73af8aa3a662?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote (US) | Remote |  | Nov 28 |
 | **[Terac](https://jobs.ashbyhq.com/terac)** | **[Software Engineers\: Interview on AI Coding Tools](https://interviewchamp.ai/jobs/terac-software-engineers-interview-on-ai-coding-tools-9b04262b-2b03-4705-97af-d5bd6e84ac20?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote |  | Nov 28 |
 | **[Turquoise Health](https://jobs.ashbyhq.com/turquoise-health)** | **[Senior Solutions Engineer, Contracts](https://interviewchamp.ai/jobs/turquoise-health-senior-solutions-engineer-contracts-7cc24e7f-8f5d-4e24-a261-e81f09244061?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $145k–$170k | Nov 27 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Mid-Level Software Engineer (L2-L3)](https://interviewchamp.ai/jobs/clera-mid-level-software-engineer-l2-l3-bc92529c-ca1b-4fbb-b6c4-4e6ca7a8f540?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | remote | Remote | $140k–$160k | Nov 27 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founding Engineer, Speech Model Training](https://interviewchamp.ai/jobs/clera-founding-engineer-speech-model-training-60c8b16f-e2ce-4ea7-b62f-2f3be1bc16bc?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | remote | Remote | $200k–$350k | Nov 27 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founding Engineer, Inference](https://interviewchamp.ai/jobs/clera-founding-engineer-inference-e184cb2e-8a13-4335-a948-e9bbe6e8d78f?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | remote | Remote | $200k–$350k | Nov 27 |
 | **[Formance](https://jobs.ashbyhq.com/formance)** | **[Pre-Sales Solutions Engineer](https://interviewchamp.ai/jobs/formance-pre-sales-solutions-engineer-46c2e90d-ff35-472e-971c-eb9031f0ce2f?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote | $160k–$200k | Nov 27 |
 | **[Affirm](https://affirm.com)** | **[Senior Software Engineer, Backend (Trust Infra)](https://interviewchamp.ai/jobs/affirm-senior-software-engineer-backend-trust-infra-8199161003?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote US | Remote | $195k–$255k | Nov 27 |
 | **[GitLab](https://gitlab.com)** | **[Enterprise Applications Engineer, Zendesk](https://interviewchamp.ai/jobs/gitlab-enterprise-applications-engineer-zendesk-8961167002?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote, United States | Remote | $86.4k–$146.4k | Nov 26 |
@@ -185,4 +185,4 @@ Remote software engineering roles, from employers' own career pages. **4,484 are
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-11-28 17:39 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-11-28 23:47 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
