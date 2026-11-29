@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote software engineering roles, from employers' own career pages. **4,487 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote software engineering roles, from employers' own career pages. **4,481 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 4,487, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
+👉 **See all 4,481, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,8 @@ Remote software engineering roles, from employers' own career pages. **4,487 are
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Augmodo](https://jobs.ashbyhq.com/augmodo)** | **[Computer Vision Engineer – Features &amp; Products](https://interviewchamp.ai/jobs/augmodo-computer-vision-engineer-features-products-879425ea-4e62-43f5-a33a-26daf4645df8?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote | From $155k | Nov 29 |
+| **[Augmodo](https://jobs.ashbyhq.com/augmodo)** | **[CV Engineer – Edge &amp; Pipeline](https://interviewchamp.ai/jobs/augmodo-cv-engineer-edge-pipeline-1449233a-f9e9-4648-81cd-cafcdef221a8?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote | From $160k | Nov 29 |
 | **[Aleph](https://jobs.ashbyhq.com/aleph)** | **[RevOps Engineer](https://interviewchamp.ai/jobs/aleph-revops-engineer-d6551957-1628-4a09-8910-8c1fe571c8e2?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Americas (Remote) | Remote | $71k–$195k | Nov 29 |
 | **[Playlab](https://jobs.ashbyhq.com/Playlab)** | **[Head of Machine Learning](https://interviewchamp.ai/jobs/playlab-head-of-machine-learning-ca5ab1ee-e98e-40ab-b131-56ac41a65088?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $220k–$260k | Nov 28 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Forward Deployed Engineer](https://interviewchamp.ai/jobs/clera-forward-deployed-engineer-bc8e6c82-050c-45b4-a92e-e25c7773d51d?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote |  | Nov 28 |
@@ -180,9 +182,7 @@ Remote software engineering roles, from employers' own career pages. **4,487 are
 | **[Protege](https://jobs.ashbyhq.com/protege)** | **[Staff Software Engineer, Transformations](https://interviewchamp.ai/jobs/protege-staff-software-engineer-transformations-24f1880c-d28b-402c-817b-96cb44fbad33?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote |  | Nov 24 |
 | **[Prompt](https://jobs.ashbyhq.com/Prompt)** | **[Senior DevOps Engineer, Team Lead](https://interviewchamp.ai/jobs/prompt-senior-devops-engineer-team-lead-a69fed87-11ee-44af-a069-88cd007d942e?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $230k–$265k | Nov 24 |
 | **[Protege](https://jobs.ashbyhq.com/protege)** | **[Founding Platform Engineer](https://interviewchamp.ai/jobs/protege-founding-platform-engineer-4df379fc-49c6-4695-ab32-721d1663d800?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote |  | Nov 24 |
-| **[Protege](https://jobs.ashbyhq.com/protege)** | **[Founding Evaluation Engineer](https://interviewchamp.ai/jobs/protege-founding-evaluation-engineer-8f8b2e96-290e-49ea-859b-68436b7dc662?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote |  | Nov 24 |
-| **[Coder](https://jobs.ashbyhq.com/coder)** | **[Senior Forward Deployed Engineer (United States)](https://interviewchamp.ai/jobs/coder-senior-forward-deployed-engineer-united-states-a13b2dc3-7b80-44ea-9c9f-20892c5dd0ef?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote | $160k–$246k | Nov 24 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-11-29 07:44 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-11-29 17:59 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
