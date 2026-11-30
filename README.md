@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote software engineering roles, from employers' own career pages. **4,481 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote software engineering roles, from employers' own career pages. **4,471 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 4,481, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
+👉 **See all 4,471, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,13 +32,14 @@ Remote software engineering roles, from employers' own career pages. **4,481 are
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Superdial](https://jobs.ashbyhq.com/superdial)** | **[Forward Deployed Engineer (Multiple Levels)](https://interviewchamp.ai/jobs/superdial-forward-deployed-engineer-multiple-levels-5019a8a4-e695-464d-a081-fea1e29161f1?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Burlingame, CA (Remote) | Remote | $125k–$250k | Nov 29 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founding Harness Engineer](https://interviewchamp.ai/jobs/clera-founding-harness-engineer-1b7befb9-e032-4ee0-9ef8-7440032666f0?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | remote | Remote |  | Nov 29 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Data Engineer](https://interviewchamp.ai/jobs/clera-senior-data-engineer-c1d03a5f-5195-41c1-a2f7-5399125969a2?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | remote | Remote | $120k–$160k | Nov 29 |
 | **[Augmodo](https://jobs.ashbyhq.com/augmodo)** | **[Computer Vision Engineer – Features &amp; Products](https://interviewchamp.ai/jobs/augmodo-computer-vision-engineer-features-products-879425ea-4e62-43f5-a33a-26daf4645df8?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote | From $155k | Nov 29 |
 | **[Augmodo](https://jobs.ashbyhq.com/augmodo)** | **[CV Engineer – Edge &amp; Pipeline](https://interviewchamp.ai/jobs/augmodo-cv-engineer-edge-pipeline-1449233a-f9e9-4648-81cd-cafcdef221a8?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote | From $160k | Nov 29 |
 | **[Aleph](https://jobs.ashbyhq.com/aleph)** | **[RevOps Engineer](https://interviewchamp.ai/jobs/aleph-revops-engineer-d6551957-1628-4a09-8910-8c1fe571c8e2?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Americas (Remote) | Remote | $71k–$195k | Nov 29 |
 | **[Playlab](https://jobs.ashbyhq.com/Playlab)** | **[Head of Machine Learning](https://interviewchamp.ai/jobs/playlab-head-of-machine-learning-ca5ab1ee-e98e-40ab-b131-56ac41a65088?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $220k–$260k | Nov 28 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Forward Deployed Engineer](https://interviewchamp.ai/jobs/clera-forward-deployed-engineer-bc8e6c82-050c-45b4-a92e-e25c7773d51d?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote |  | Nov 28 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Aerothermal Engineer - Vehicle](https://interviewchamp.ai/jobs/clera-senior-aerothermal-engineer-vehicle-14aaec6b-e576-403e-84a1-cfc772a63a8d?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Los Angeles (Remote) | Remote | $170k–$220k | Nov 28 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founding Forward Deployed Engineer](https://interviewchamp.ai/jobs/clera-founding-forward-deployed-engineer-d85752f4-94d1-43af-acfa-562bd201cd77?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote | $130k–$215k | Nov 28 |
 | **[Walrusfi](https://jobs.ashbyhq.com/walrusfi)** | **[Senior Software Engineer (Full Stack)](https://interviewchamp.ai/jobs/walrusfi-senior-software-engineer-full-stack-aa6fd41d-bdbd-4e88-bf32-73af8aa3a662?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote (US) | Remote |  | Nov 28 |
 | **[Turquoise Health](https://jobs.ashbyhq.com/turquoise-health)** | **[Senior Solutions Engineer, Contracts](https://interviewchamp.ai/jobs/turquoise-health-senior-solutions-engineer-contracts-7cc24e7f-8f5d-4e24-a261-e81f09244061?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $145k–$170k | Nov 27 |
 | **[Formance](https://jobs.ashbyhq.com/formance)** | **[Pre-Sales Solutions Engineer](https://interviewchamp.ai/jobs/formance-pre-sales-solutions-engineer-46c2e90d-ff35-472e-971c-eb9031f0ce2f?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote | $160k–$200k | Nov 27 |
@@ -181,8 +182,7 @@ Remote software engineering roles, from employers' own career pages. **4,481 are
 | **[Tennr](https://jobs.ashbyhq.com/tennr)** | **[Lead Software Engineer](https://interviewchamp.ai/jobs/tennr-lead-software-engineer-78ab4f2b-e3cc-4cce-97bb-112ae4f43663?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York City Office (Remote) | Remote | $200k–$300k | Nov 24 |
 | **[Protege](https://jobs.ashbyhq.com/protege)** | **[Staff Software Engineer, Transformations](https://interviewchamp.ai/jobs/protege-staff-software-engineer-transformations-24f1880c-d28b-402c-817b-96cb44fbad33?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote |  | Nov 24 |
 | **[Prompt](https://jobs.ashbyhq.com/Prompt)** | **[Senior DevOps Engineer, Team Lead](https://interviewchamp.ai/jobs/prompt-senior-devops-engineer-team-lead-a69fed87-11ee-44af-a069-88cd007d942e?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $230k–$265k | Nov 24 |
-| **[Protege](https://jobs.ashbyhq.com/protege)** | **[Founding Platform Engineer](https://interviewchamp.ai/jobs/protege-founding-platform-engineer-4df379fc-49c6-4695-ab32-721d1663d800?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote |  | Nov 24 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-11-29 17:59 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-11-30 00:31 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
