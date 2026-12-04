@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote software engineering roles, from employers' own career pages. **4,536 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote software engineering roles, from employers' own career pages. **4,527 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 4,536, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
+👉 **See all 4,527, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,8 @@ Remote software engineering roles, from employers' own career pages. **4,536 are
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Lucidcomputing](https://jobs.ashbyhq.com/lucidcomputing)** | **[Datacenter Lifecycle Engineer](https://interviewchamp.ai/jobs/lucidcomputing-datacenter-lifecycle-engineer-b598cbd9-4ea1-489d-adf9-c9430bbc9447?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | San Francisco (Remote) | Remote | $170k–$275k | Dec 4 |
+| **[Astronomer](https://astronomer.io)** | **[Documentation Engineer](https://interviewchamp.ai/jobs/astronomer-documentation-engineer-9f8188b1-b8f6-4110-86d4-998f9bebdc08?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote (United States) | Remote | $150k–$165k | Dec 4 |
 | **[Future](https://job-boards.greenhouse.io/future)** | **[Lead Security Engineer](https://interviewchamp.ai/jobs/future-lead-security-engineer-4760737005?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $200k–$250k | Dec 4 |
 | **[Mecka.ai](https://jobs.ashbyhq.com/mecka.ai)** | **[Machine Learning Engineer, Robotic Data Quality and Evals](https://interviewchamp.ai/jobs/mecka-ai-machine-learning-engineer-robotic-data-quality-and-evals-1d9ffdb0-c56a-4ea2-881c-636b36fcd4d9?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | San Francisco (Remote) | Remote | $150k–$200k | Dec 4 |
 | **[OpenAI](https://jobs.ashbyhq.com/openai)** | **[Hardware Design Engineer, AI for Chip Design](https://interviewchamp.ai/jobs/openai-hardware-design-engineer-ai-for-chip-design-5d258f2f-6031-477d-b49c-aabd9e4ca443?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | San Francisco (Remote) | Remote | $287k–$423k | Dec 4 |
@@ -180,9 +182,7 @@ Remote software engineering roles, from employers' own career pages. **4,536 are
 | **[Nextech](https://jobs.lever.co/nextech)** | **[Associate Software Support Representative (Remote - US)](https://interviewchamp.ai/jobs/nextech-associate-software-support-representative-remote-us-18313fab-9a03-404c-b865-db91b4c55fbc?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote |  | Dec 2 |
 | **[Vailexa](https://job-boards.greenhouse.io/vailexa)** | **[Product Security Engineer x2](https://interviewchamp.ai/jobs/vailexa-product-security-engineer-x2-4531386009?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | (Remote) | Remote |  | Dec 2 |
 | **[Vailexa](https://job-boards.greenhouse.io/vailexa)** | **[DevOps Engineer](https://interviewchamp.ai/jobs/vailexa-devops-engineer-4531351009?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote |  | Dec 2 |
-| **[Air](https://job-boards.greenhouse.io/air)** | **[Senior Data Platform Engineer](https://interviewchamp.ai/jobs/air-senior-data-platform-engineer-4531372009?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Pittsburgh, Pennsylvania, United States; Remote | Remote |  | Dec 2 |
-| **[Vailexa](https://job-boards.greenhouse.io/vailexa)** | **[Identity Security Engineer (CrowdStrike Identity Protection)](https://interviewchamp.ai/jobs/vailexa-identity-security-engineer-crowdstrike-identity-protection-4531313009?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote |  | Dec 2 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-04 04:36 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-04 15:07 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
