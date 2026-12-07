@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote software engineering roles, from employers' own career pages. **4,561 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote software engineering roles, from employers' own career pages. **4,551 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 4,561, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
+👉 **See all 4,551, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,9 @@ Remote software engineering roles, from employers' own career pages. **4,561 are
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Salmon Group](https://jobs.ashbyhq.com/salmon-group)** | **[AI Mobile Developer](https://interviewchamp.ai/jobs/salmon-group-ai-mobile-developer-53ba3f80-024d-455e-8e21-f5b07d223d00?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote |  | Dec 7 |
+| **[Defuse Labs](https://job-boards.eu.greenhouse.io)** | **[Senior Security Engineer](https://interviewchamp.ai/jobs/defuselabs-senior-security-engineer-5059892101?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Global - Remote | Remote |  | Dec 7 |
+| **[Matia](https://jobs.ashbyhq.com/matia)** | **[Technical Support Engineer](https://interviewchamp.ai/jobs/matia-technical-support-engineer-948154e5-4a75-4e09-821a-992bae22815b?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | NY / Miami / US Remote | Remote |  | Dec 7 |
 | **[Harvey](https://jobs.ashbyhq.com/harvey)** | **[Senior Product Security Engineer](https://interviewchamp.ai/jobs/harvey-senior-product-security-engineer-50a8df2a-c50e-4326-ae90-0c9f8ee0cf1d?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | San Francisco (Remote) | Remote | $188k–$282k | Dec 6 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Forward Deployed Engineer](https://interviewchamp.ai/jobs/clera-forward-deployed-engineer-3e1e89fe-8660-44be-a550-68a89aa90fc6?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote |  | Dec 6 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founding Backend Engineer](https://interviewchamp.ai/jobs/clera-founding-backend-engineer-e6e2e446-e064-48ac-b3f7-90c3fba75af4?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote | $200k–$250k | Dec 6 |
@@ -115,7 +118,6 @@ Remote software engineering roles, from employers' own career pages. **4,561 are
 | **[Muon Space](https://muonspace.com)** | **[Senior Electrical Design Engineer](https://interviewchamp.ai/jobs/muonspace-senior-electrical-design-engineer-5317052007?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $192k–$212k | Dec 4 |
 | **[Muon Space](https://muonspace.com)** | **[Staff Electrical Design Engineer](https://interviewchamp.ai/jobs/muonspace-staff-electrical-design-engineer-5317054007?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $216k–$237k | Dec 4 |
 | **[Allwyn Corp](https://jobs.ashbyhq.com/allwyn-corp)** | **[Salesforce Marketing Cloud Developer](https://interviewchamp.ai/jobs/allwyn-corp-salesforce-marketing-cloud-developer-894eb67e-7a3f-499a-b042-a918cd1c5b84?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Allwyn US- Remote | Remote |  | Dec 4 |
-| **[Allwyn Corp](https://jobs.ashbyhq.com/allwyn-corp)** | **[Microsoft Power Platform Developer](https://interviewchamp.ai/jobs/allwyn-corp-microsoft-power-platform-developer-0ba78e92-32a4-4976-9468-e8be1498e89f?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Allwyn US- Remote | Remote |  | Dec 4 |
 | **[Data Systems Analysts, Inc.](https://job-boards.greenhouse.io/datasystemsanalystsinc)** | **[Senior Test Engineer - AETC](https://interviewchamp.ai/jobs/datasystemsanalystsinc-senior-test-engineer-aetc-5501713008?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $85k–$95k | Dec 4 |
 | **[Liveramp Inc](https://jobs.ashbyhq.com/liveramp-inc)** | **[Sr. Data Engineer](https://interviewchamp.ai/jobs/liveramp-inc-sr-data-engineer-8552f65e-1db3-4121-9942-3bafa1f1c38d?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | San Francisco, CA (Remote) | Remote | $154k–$196.5k | Dec 4 |
 | **[Astra](https://jobs.ashbyhq.com/astra)** | **[Senior Platform Engineer](https://interviewchamp.ai/jobs/astra-senior-platform-engineer-b1aa864a-a3fe-4be2-af44-42d671f6c755?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote - US Only | Remote | $190k–$230k | Dec 4 |
@@ -180,9 +182,7 @@ Remote software engineering roles, from employers' own career pages. **4,561 are
 | **[First Resonance](https://jobs.ashbyhq.com/first-resonance)** | **[Forward Deployed Engineer (D.C. / East Coast)](https://interviewchamp.ai/jobs/first-resonance-forward-deployed-engineer-d-c-east-coast-59fab821-a048-440a-a1ea-33df0a599ae2?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Washington D.C. / East Coast Area (Remote) | Remote | $150k–$180k | Dec 3 |
 | **[Nexus Cognitive](https://jobs.ashbyhq.com/nexus-cognitive)** | **[Security Engineer](https://interviewchamp.ai/jobs/nexus-cognitive-security-engineer-8191b847-98d0-43d3-aa25-f6c5d580d921?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Atlanta HQ (Remote) | Remote |  | Dec 3 |
 | **[Akasa](https://akasa.ai)** | **[Sr. Software Engineer, Backend](https://interviewchamp.ai/jobs/akasa-sr-software-engineer-backend-09c7bee7-6f13-4d4b-9726-3b0e198610f6?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | San Francisco, CA, USA (Remote) | Remote | $180k–$230k | Dec 3 |
-| **[Vannevar](https://vannevar.ai)** | **[Security Engineer](https://interviewchamp.ai/jobs/vannevarlabs-security-engineer-5316229007?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote; Washington, District of Columbia, United States | Remote | $160k–$210k | Dec 3 |
-| **[D-Matrix](https://d-matrix.com)** | **[Senior Supply Chain Program Manager, Commodity Manager – AI Infrastructure](https://interviewchamp.ai/jobs/d-matrix-senior-supply-chain-program-manager-commodity-manager-ai-infrastructure-b953f6ce-6408-4084-803a-c3394f431452?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Santa Clara (Remote) | Remote | $100k–$175k | Dec 3 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-07 00:25 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-07 13:53 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
