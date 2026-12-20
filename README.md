@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote software engineering roles, from employers' own career pages. **4,490 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote software engineering roles, from employers' own career pages. **4,474 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 4,490, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
+👉 **See all 4,474, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,9 +32,11 @@ Remote software engineering roles, from employers' own career pages. **4,490 are
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Product Engineer](https://interviewchamp.ai/jobs/clera-senior-product-engineer-6cf8a6d4-7abb-4112-bc42-2c55ec37daf7?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | remote | Remote | $150k–$240k | Dec 19 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Mobile Engineer](https://interviewchamp.ai/jobs/clera-senior-mobile-engineer-28be9874-f93e-45f5-a2c4-1c6ec24fc82e?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | remote | Remote | $120k | Dec 19 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Backend Engineer, Real-time Data](https://interviewchamp.ai/jobs/clera-senior-backend-engineer-real-time-data-1dfba7fb-6a1b-4eb4-bd3c-351af3c38a89?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | remote | Remote | $120k | Dec 19 |
+| **[Seneca Holdings](https://senecaholdings.com)** | **[IT Junior Developer](https://interviewchamp.ai/jobs/shinvestmentsllc-it-junior-developer-4766149005?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote |  | Dec 20 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Forward Deployed Engineer](https://interviewchamp.ai/jobs/clera-forward-deployed-engineer-d710aad2-d6cf-40a7-b856-44658d159387?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote |  | Dec 20 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Structural Engineer](https://interviewchamp.ai/jobs/clera-senior-structural-engineer-e847b380-df83-4570-a0ae-b2a092fe50a0?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | remote | Remote | $118k–$148k | Dec 20 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Core Systems Engineer](https://interviewchamp.ai/jobs/clera-core-systems-engineer-70346335-817a-43d6-ad87-cbebf68e8d0b?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | remote | Remote | $100k–$250k | Dec 20 |
+| **[Valtech](https://valtech.com)** | **[Lead QA Engineer](https://interviewchamp.ai/jobs/valtech-lead-qa-engineer-5078703101?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States - Remote | Remote |  | Dec 20 |
 | **[Cerebras](https://jobs.ashbyhq.com/cerebras)** | **[Staff RTL Design Engineer](https://interviewchamp.ai/jobs/cerebras-staff-rtl-design-engineer-673ff1e3-dce2-4d0e-8601-a9c8103ad053?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Sunnyvale, CA (Remote) | Remote | $200k–$260k | Dec 19 |
 | **[Neural Earth](https://jobs.ashbyhq.com/neural-earth)** | **[AI/ML Engineer II](https://interviewchamp.ai/jobs/neural-earth-ai-ml-engineer-ii-61cdc853-2b8f-4d15-83fe-6f6cdc3c9256?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote | $145k–$160k | Dec 19 |
 | **[Fresnosummit](https://jobs.ashbyhq.com/fresnosummit)** | **[Senior AI Engineer](https://interviewchamp.ai/jobs/fresnosummit-senior-ai-engineer-19a07e5f-e50e-4f4d-a22d-596be105cb70?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $180k–$250k | Dec 19 |
@@ -180,9 +182,7 @@ Remote software engineering roles, from employers' own career pages. **4,490 are
 | **[Rivian and Volkswagen Group Technologies](https://jobs.ashbyhq.com/rivianvw.tech)** | **[Reliability Engineer](https://interviewchamp.ai/jobs/rivianvw-tech-reliability-engineer-058166ca-bd65-42d6-9971-8da85de578bc?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Irvine, California (Remote) | Remote | $107k–$147.7k | Dec 17 |
 | **[Evio](https://job-boards.greenhouse.io/evio)** | **[Associate AI Software Engineer](https://interviewchamp.ai/jobs/evio-associate-ai-software-engineer-4765515005?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote, United States | Remote | From $85k | Dec 17 |
 | **[Tempo Xyz](https://jobs.ashbyhq.com/tempo-xyz)** | **[Infrastructure Engineer](https://interviewchamp.ai/jobs/tempo-xyz-infrastructure-engineer-507099e8-0ed9-40ed-8db8-96980f367a4f?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York, San Francisco (Remote) | Remote |  | Dec 17 |
-| **[Buildforce](https://jobs.ashbyhq.com/buildforce)** | **[Associate Software Engineer](https://interviewchamp.ai/jobs/buildforce-associate-software-engineer-7abfe40f-70e9-4793-a480-398014f5dae0?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Austin Office (Remote) | Remote |  | Dec 17 |
-| **[Valinor](https://jobs.ashbyhq.com/valinor)** | **[Senior Mechanical Engineer](https://interviewchamp.ai/jobs/valinor-senior-mechanical-engineer-65ac0141-8f1e-4d32-aefa-f6ee4211724e?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Washington, D.C. (Remote) | Remote |  | Dec 17 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-20 12:40 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-20 19:25 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
