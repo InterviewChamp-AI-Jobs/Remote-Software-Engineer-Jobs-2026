@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote software engineering roles, from employers' own career pages. **4,474 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote software engineering roles, from employers' own career pages. **4,467 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 4,474, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
+👉 **See all 4,467, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,8 @@ Remote software engineering roles, from employers' own career pages. **4,474 are
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Rainforest Pay](https://jobs.ashbyhq.com/rainforest-pay)** | **[Software Engineer - Risk Team](https://interviewchamp.ai/jobs/rainforest-pay-software-engineer-risk-team-29bf40f3-43af-4117-965e-5c3ed022c521?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Atlanta HQ (Remote) | Remote |  | Dec 20 |
+| **[Rainforest Pay](https://jobs.ashbyhq.com/rainforest-pay)** | **[Software Engineer - Experience Team](https://interviewchamp.ai/jobs/rainforest-pay-software-engineer-experience-team-d1d92678-033d-45a8-a3b1-e8caecdb5c5a?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Atlanta HQ (Remote) | Remote |  | Dec 20 |
 | **[Seneca Holdings](https://senecaholdings.com)** | **[IT Junior Developer](https://interviewchamp.ai/jobs/shinvestmentsllc-it-junior-developer-4766149005?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote |  | Dec 20 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Forward Deployed Engineer](https://interviewchamp.ai/jobs/clera-forward-deployed-engineer-d710aad2-d6cf-40a7-b856-44658d159387?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote |  | Dec 20 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Structural Engineer](https://interviewchamp.ai/jobs/clera-senior-structural-engineer-e847b380-df83-4570-a0ae-b2a092fe50a0?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | remote | Remote | $118k–$148k | Dec 20 |
@@ -180,9 +182,7 @@ Remote software engineering roles, from employers' own career pages. **4,474 are
 | **[8090 Solutions Inc](https://jobs.ashbyhq.com/8090%20Solutions%20Inc)** | **[Member of GTM Staff, Sales Engineer](https://interviewchamp.ai/jobs/8090-solutions-inc-member-of-gtm-staff-sales-engineer-8df7a80a-d6a4-43d4-93f0-1eaab352ca48?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote U.S | Remote | $180k–$255k | Dec 17 |
 | **[Ping Identity](https://pingidentity.com)** | **[Staff Site Reliability Engineer](https://interviewchamp.ai/jobs/pingidentity-staff-site-reliability-engineer-8970050002?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | USA - Remote | Remote | $145k–$195k | Dec 17 |
 | **[Rivian and Volkswagen Group Technologies](https://jobs.ashbyhq.com/rivianvw.tech)** | **[Reliability Engineer](https://interviewchamp.ai/jobs/rivianvw-tech-reliability-engineer-058166ca-bd65-42d6-9971-8da85de578bc?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Irvine, California (Remote) | Remote | $107k–$147.7k | Dec 17 |
-| **[Evio](https://job-boards.greenhouse.io/evio)** | **[Associate AI Software Engineer](https://interviewchamp.ai/jobs/evio-associate-ai-software-engineer-4765515005?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote, United States | Remote | From $85k | Dec 17 |
-| **[Tempo Xyz](https://jobs.ashbyhq.com/tempo-xyz)** | **[Infrastructure Engineer](https://interviewchamp.ai/jobs/tempo-xyz-infrastructure-engineer-507099e8-0ed9-40ed-8db8-96980f367a4f?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York, San Francisco (Remote) | Remote |  | Dec 17 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-20 19:25 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-21 00:31 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
