@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote software engineering roles, from employers' own career pages. **4,459 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote software engineering roles, from employers' own career pages. **4,448 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 4,459, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
+👉 **See all 4,448, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,10 @@ Remote software engineering roles, from employers' own career pages. **4,459 are
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Rivian and Volkswagen Group Technologies](https://jobs.ashbyhq.com/rivianvw.tech)** | **[Senior Systems Integration Engineer](https://interviewchamp.ai/jobs/rivianvw-tech-senior-systems-integration-engineer-338ec5c7-04d3-4e10-9b96-5b27e71a71cb?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Irvine, California (Remote) | Remote | $146.9k–$202k | Dec 22 |
+| **[Openart](https://jobs.ashbyhq.com/openart)** | **[Senior Security Engineer](https://interviewchamp.ai/jobs/openart-senior-security-engineer-56b06a6a-18d5-4003-a35e-a1f99e360fdb?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | San Carlos, California, USA (Remote) | Remote | $180k–$250k | Dec 22 |
+| **[ClearGov](https://job-boards.greenhouse.io/cleargov)** | **[Solutions Engineer](https://interviewchamp.ai/jobs/cleargov-solutions-engineer-4563213009?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States, Remote | Remote | $100k–$130k | Dec 22 |
+| **[Rivian and Volkswagen Group Technologies](https://jobs.ashbyhq.com/rivianvw.tech)** | **[Staff Intergration &amp; Test Software Engineer, Infotainment](https://interviewchamp.ai/jobs/rivianvw-tech-staff-intergration-test-software-engineer-infotainment-ba520038-e30d-4301-9331-6a40c99c2fe5?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Palo Alto, California (Remote) | Remote | $186k–$255.8k | Dec 22 |
 | **[Squarespace](http://www.squarespace.com)** | **[Staff Product Manager &amp; Software Engineer, Infrastructure Efficiency](https://interviewchamp.ai/jobs/squarespace-staff-product-manager-software-engineer-infrastructure-efficiency-8507626?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York City; Remote, United States | Remote | $155k–$299k | Dec 22 |
 | **[Zencastr](https://jobs.ashbyhq.com/zencastr)** | **[QA Engineer](https://interviewchamp.ai/jobs/zencastr-qa-engineer-b1b7edc4-729d-4ce7-8e17-c5d56998ac9a?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote |  | Dec 22 |
 | **[Quindar](https://jobs.ashbyhq.com/quindar)** | **[Sr Backend Software Engineer, Command &amp; Control (Python)](https://interviewchamp.ai/jobs/quindar-sr-backend-software-engineer-command-control-python-a0c1b9d1-d8d3-4b26-9b56-3b047d825b1e?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Denver, CO (Remote) | Remote | $155k–$190k | Dec 22 |
@@ -178,11 +182,7 @@ Remote software engineering roles, from employers' own career pages. **4,459 are
 | **[Olsson](https://job-boards.greenhouse.io/olsson)** | **[Senior Civil Engineer- Federal Engineering &amp; Design](https://interviewchamp.ai/jobs/olsson-senior-civil-engineer-federal-engineering-design-5515601008?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote |  | Dec 18 |
 | **[TrilogyFederal](https://jobs.lever.co/TrilogyFederal)** | **[Salesforce Developer - 1099 Contractor](https://interviewchamp.ai/jobs/trilogyfederal-salesforce-developer-1099-contractor-87d6d216-c077-48d2-b5b1-39f7fd905493?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Arlington, VA (Remote) | Remote |  | Dec 18 |
 | **[EvolutionIQ](https://job-boards.greenhouse.io/evolutioniq)** | **[Principal Software Engineer (CCC Core Casualty)](https://interviewchamp.ai/jobs/evolutioniq-principal-software-engineer-ccc-core-casualty-6301578004?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Chicago or Remote | Remote |  | Dec 18 |
-| **[Duck Duck Go](https://jobs.ashbyhq.com/duck-duck-go)** | **[Staff Security Engineer, Agentic](https://interviewchamp.ai/jobs/duck-duck-go-staff-security-engineer-agentic-75e9682a-a4e8-496d-a1a8-e91c36be4a89?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $239k | Dec 18 |
-| **[Resend](https://jobs.ashbyhq.com/resend)** | **[Software Engineer](https://interviewchamp.ai/jobs/resend-software-engineer-2e0dc09e-72be-4f3f-add3-769a43537ab8?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Americas (Remote) | Remote | $140k–$200k | Dec 18 |
-| **[Think of Us](https://thinkofus.org)** | **[Data-Focused Software Engineer](https://interviewchamp.ai/jobs/thinkofus-data-focused-software-engineer-4736229006?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $125k–$150k | Dec 18 |
-| **[Aledade](https://aledade.com)** | **[Senior Data Platform Engineer II (Snowflake)](https://interviewchamp.ai/jobs/aledade-senior-data-platform-engineer-ii-snowflake-797e906f-de6b-4f7b-b9f1-c1a5b26f6397?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote, United States | Remote | $153k–$207k | Dec 18 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-22 02:45 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-22 10:31 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
