@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote software engineering roles, from employers' own career pages. **4,404 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote software engineering roles, from employers' own career pages. **4,402 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 4,404, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
+👉 **See all 4,402, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,8 @@ Remote software engineering roles, from employers' own career pages. **4,404 are
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Product Engineer, Healthcare Operations](https://interviewchamp.ai/jobs/clera-product-engineer-healthcare-operations-fdff24e0-f846-4320-ac27-b73a29dbe692?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote |  | Dec 26 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Research Engineer, AI Evals](https://interviewchamp.ai/jobs/clera-research-engineer-ai-evals-b0a0dd5e-6e3a-4160-b0e4-cf905bc4a2ec?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Palo Alto (Remote) | Remote | $180k–$350k | Dec 26 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founding Engineer](https://interviewchamp.ai/jobs/clera-founding-engineer-abfc7dc7-40fe-46a5-956b-58a9be7ed1ad?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote | $156k–$182k | Dec 25 |
 | **[K2 Space](https://job-boards.greenhouse.io/k2spacecorporation)** | **[Senior Serdes Characterization &amp; Post-Silicon Validation Engineer](https://interviewchamp.ai/jobs/k2spacecorporation-senior-serdes-characterization-post-silicon-validation-engineer-5520184008?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States - Remote | Remote | $170k–$250k | Dec 24 |
 | **[K2 Space](https://job-boards.greenhouse.io/k2spacecorporation)** | **[Senior RF/mmWave Post-Silicon Validation Engineer](https://interviewchamp.ai/jobs/k2spacecorporation-senior-rf-mmwave-post-silicon-validation-engineer-5520183008?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States - Remote | Remote | $170k–$250k | Dec 24 |
@@ -40,8 +42,6 @@ Remote software engineering roles, from employers' own career pages. **4,404 are
 | **[Material Bank](https://boards.greenhouse.io/materialbank)** | **[Staff Back End Engineer](https://interviewchamp.ai/jobs/materialbank-staff-back-end-engineer-8242539003?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote |  | Dec 24 |
 | **[Nemean Solutions LLC](https://recruiting.paylocity.com)** | **[Full Stack Developer - Intermediate - MARFORRES](https://interviewchamp.ai/jobs/nemean-solutions-llc-full-stack-developer-intermediate-marforres-4756108?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $100k–$125k | Dec 24 |
 | **[Truezerotech](https://jobs.lever.co/truezerotech)** | **[Senior Information Engineer (R-00298)](https://interviewchamp.ai/jobs/truezerotech-senior-information-engineer-r-00298-4131cc0d-dcae-4cf7-9729-cd3645ee1800?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote |  | Dec 24 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Member of Technical Staff, Design Engineer](https://interviewchamp.ai/jobs/clera-member-of-technical-staff-design-engineer-646d278f-1a5a-4e16-8d0a-81caff4585a8?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote | $225k–$350k | Dec 24 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[US Founding Engineer](https://interviewchamp.ai/jobs/clera-us-founding-engineer-20b1f124-6d07-4d72-a56f-a0a1c435cc00?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote | $200k–$400k | Dec 24 |
 | **[Zip](https://jobs.ashbyhq.com/zip)** | **[Staff Software Engineer, Contract Orchestration](https://interviewchamp.ai/jobs/zip-staff-software-engineer-contract-orchestration-de211038-7cd0-4f35-9733-6add73816837?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | San Francisco (Remote) | Remote | $200k–$300k | Dec 24 |
 | **[Capital Technology Group](https://boards.greenhouse.io/capitaltg)** | **[DevOps/Data Engineer](https://interviewchamp.ai/jobs/capitaltg-devops-data-engineer-5336720007?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $110k–$130k | Dec 24 |
 | **[Capital Technology Group](https://boards.greenhouse.io/capitaltg)** | **[Senior Ruby on Rails Engineer](https://interviewchamp.ai/jobs/capitaltg-senior-ruby-on-rails-engineer-5336708007?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote (US) | Remote | $120k–$150k | Dec 24 |
@@ -185,4 +185,4 @@ Remote software engineering roles, from employers' own career pages. **4,404 are
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-26 17:45 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-26 22:08 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
