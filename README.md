@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote software engineering roles, from employers' own career pages. **4,398 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote software engineering roles, from employers' own career pages. **4,381 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 4,398, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
+👉 **See all 4,381, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,9 +35,11 @@ Remote software engineering roles, from employers' own career pages. **4,398 are
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Agent Engineer](https://interviewchamp.ai/jobs/clera-senior-agent-engineer-318ace4c-f2b3-4cd1-b75b-ac42e645405c?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Palo Alto (Remote) | Remote |  | Dec 27 |
+| **[Clickhouse](https://jobs.ashbyhq.com/clickhouse)** | **[Senior Cloud Platform Engineer - Control Plane](https://interviewchamp.ai/jobs/clickhouse-senior-cloud-platform-engineer-control-plane-bce68475-1f05-4e12-93b9-913bc16fc74d?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote | $150k–$240k | Dec 27 |
+| **[Neuroscale](https://jobs.ashbyhq.com/neuroscale)** | **[Founding Software Engineer](https://interviewchamp.ai/jobs/neuroscale-founding-software-engineer-3429ea22-6e60-4e7d-8e78-f7d6f708c995?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $150k–$200k | Dec 27 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Product Engineer, Healthcare Operations](https://interviewchamp.ai/jobs/clera-product-engineer-healthcare-operations-fdff24e0-f846-4320-ac27-b73a29dbe692?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote |  | Dec 26 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Research Engineer, AI Evals](https://interviewchamp.ai/jobs/clera-research-engineer-ai-evals-b0a0dd5e-6e3a-4160-b0e4-cf905bc4a2ec?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Palo Alto (Remote) | Remote | $180k–$350k | Dec 26 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founding Engineer](https://interviewchamp.ai/jobs/clera-founding-engineer-abfc7dc7-40fe-46a5-956b-58a9be7ed1ad?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote | $156k–$182k | Dec 25 |
 | **[K2 Space](https://job-boards.greenhouse.io/k2spacecorporation)** | **[Senior Serdes Characterization &amp; Post-Silicon Validation Engineer](https://interviewchamp.ai/jobs/k2spacecorporation-senior-serdes-characterization-post-silicon-validation-engineer-5520184008?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States - Remote | Remote | $170k–$250k | Dec 24 |
 | **[K2 Space](https://job-boards.greenhouse.io/k2spacecorporation)** | **[Senior RF/mmWave Post-Silicon Validation Engineer](https://interviewchamp.ai/jobs/k2spacecorporation-senior-rf-mmwave-post-silicon-validation-engineer-5520183008?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States - Remote | Remote | $170k–$250k | Dec 24 |
 | **[K2 Space](https://job-boards.greenhouse.io/k2spacecorporation)** | **[Senior Post-Silicon Validation Engineer](https://interviewchamp.ai/jobs/k2spacecorporation-senior-post-silicon-validation-engineer-5520182008?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States - Remote | Remote | $170k–$250k | Dec 24 |
@@ -183,9 +185,7 @@ Remote software engineering roles, from employers' own career pages. **4,398 are
 | **[ClearGov](https://job-boards.greenhouse.io/cleargov)** | **[Solutions Engineer](https://interviewchamp.ai/jobs/cleargov-solutions-engineer-4563213009?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States, Remote | Remote | $100k–$130k | Dec 22 |
 | **[Rivian and Volkswagen Group Technologies](https://jobs.ashbyhq.com/rivianvw.tech)** | **[Staff Intergration &amp; Test Software Engineer, Infotainment](https://interviewchamp.ai/jobs/rivianvw-tech-staff-intergration-test-software-engineer-infotainment-ba520038-e30d-4301-9331-6a40c99c2fe5?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Palo Alto, California (Remote) | Remote | $186k–$255.8k | Dec 22 |
 | **[Squarespace](http://www.squarespace.com)** | **[Staff Product Manager &amp; Software Engineer, Infrastructure Efficiency](https://interviewchamp.ai/jobs/squarespace-staff-product-manager-software-engineer-infrastructure-efficiency-8507626?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York City; Remote, United States | Remote | $155k–$299k | Dec 22 |
-| **[Zencastr](https://jobs.ashbyhq.com/zencastr)** | **[QA Engineer](https://interviewchamp.ai/jobs/zencastr-qa-engineer-b1b7edc4-729d-4ce7-8e17-c5d56998ac9a?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote |  | Dec 22 |
-| **[Quindar](https://jobs.ashbyhq.com/quindar)** | **[Sr Backend Software Engineer, Command &amp; Control (Python)](https://interviewchamp.ai/jobs/quindar-sr-backend-software-engineer-command-control-python-a0c1b9d1-d8d3-4b26-9b56-3b047d825b1e?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Denver, CO (Remote) | Remote | $155k–$190k | Dec 22 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-27 13:42 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-27 19:53 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
