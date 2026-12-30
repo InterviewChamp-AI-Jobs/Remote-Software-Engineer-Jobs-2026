@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote software engineering roles, from employers' own career pages. **4,298 are live right now.** This list shows the newest 140 posted in the last 7 days and refreshes every few hours.
+Remote software engineering roles, from employers' own career pages. **4,290 are live right now.** This list shows the newest 135 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 4,298, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
+👉 **See all 4,290, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,6 +35,8 @@ Remote software engineering roles, from employers' own career pages. **4,298 are
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Stitch Fix](https://www.stitchfix.com)** | **[Principal Full-Stack Data Scientist - Foundational Models](https://interviewchamp.ai/jobs/stitchfix-principal-full-stack-data-scientist-foundational-models-8521715?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote, USA | Remote | $200k–$237k | Dec 30 |
+| **[Glydways](https://job-boards.greenhouse.io/glydways)** | **[Autonomy Software Engineering Intern](https://interviewchamp.ai/jobs/glydways-autonomy-software-engineering-intern-5340331007?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote |  | Dec 29 |
 | **[Voyager Technologies, Inc.](https://job-boards.greenhouse.io/voyagertechnologiesinc)** | **[Senior Structures Engineer – Launch Systems](https://interviewchamp.ai/jobs/voyagertechnologiesinc-senior-structures-engineer-launch-systems-4519018009?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Mojave, CA; Long Beach, CA; El Segundo, CA; or Remote | Remote | $130k–$190k | Dec 29 |
 | **[Lumana](https://jobs.ashbyhq.com/lumana)** | **[Solutions Engineer](https://interviewchamp.ai/jobs/lumana-solutions-engineer-86b74268-35d7-42e3-b404-7730c36f35b7?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States - Remote | Remote | $140k–$160k | Dec 29 |
 | **[Deepwatch](https://www.deepwatch.com)** | **[Senior Detection Engineer](https://interviewchamp.ai/jobs/deepwatchinc-senior-detection-engineer-4767275005?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Tampa, FL Hybrid or Remote | Remote | $115k–$135k | Dec 29 |
@@ -168,14 +170,7 @@ Remote software engineering roles, from employers' own career pages. **4,298 are
 | **[Finout](https://jobs.ashbyhq.com/finout)** | **[Forward Deployed Engineer](https://interviewchamp.ai/jobs/finout-forward-deployed-engineer-e21828c6-4b8f-46a8-a126-325e6eec4d99?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote |  | Dec 23 |
 | **[Vultr](https://jobs.ashbyhq.com/Vultr)** | **[Senior Customer Reliability Engineer](https://interviewchamp.ai/jobs/vultr-senior-customer-reliability-engineer-253326c2-0a70-4c8b-ae28-4f4e57aaadf2?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote - United States | Remote |  | Dec 23 |
 | **[Notion](https://notion.so)** | **[GTM Engineer, Marketing Systems](https://interviewchamp.ai/jobs/notion-gtm-engineer-marketing-systems-c95e9307-edfd-4c4d-8020-1b6eef7c1e26?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | San Francisco, California (Remote) | Remote | $183k–$225k | Dec 23 |
-| **[Imprint](https://jobs.ashbyhq.com/imprint)** | **[Staff Data Engineer](https://interviewchamp.ai/jobs/imprint-staff-data-engineer-0cdb4c11-ff0f-4407-84f0-ab4b7fd86ff8?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York City (Remote) | Remote | $200k–$235k | Dec 23 |
-| **[Twilio](https://twilio.com)** | **[Software Engineer (L3)](https://interviewchamp.ai/jobs/twilio-software-engineer-l3-8476928?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote - US | Remote |  | Dec 23 |
-| **[Workos](https://jobs.ashbyhq.com/workos)** | **[Engineering Manager - Developer Productivity](https://interviewchamp.ai/jobs/workos-engineering-manager-developer-productivity-e44f49e1-3f33-4c0f-9e32-6b1685264c9e?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | San Francisco (Remote) | Remote | $250k–$330k | Dec 23 |
-| **[Abridge](https://abridge.com)** | **[Member of Technical Staff, Machine Learning Platform](https://interviewchamp.ai/jobs/abridge-member-of-technical-staff-machine-learning-platform-c7f09dee-07ca-444f-803d-961e7f88056b?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | SF Office (Remote) | Remote | $221k–$260k | Dec 23 |
-| **[Titan AI](https://jobs.ashbyhq.com/titan-ai)** | **[Senior DevOps Engineer](https://interviewchamp.ai/jobs/titan-ai-senior-devops-engineer-95ffd38a-e75f-4af8-bea7-69bd4285e257?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote | $180k–$210k | Dec 23 |
-| **[Titan AI](https://jobs.ashbyhq.com/titan-ai)** | **[Senior Platform &amp; Infrastructure Engineer](https://interviewchamp.ai/jobs/titan-ai-senior-platform-infrastructure-engineer-a85f8f9f-59d7-457d-98ab-12d2b8da7433?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote | $175k–$235k | Dec 23 |
-| **[Prominence Advisors](https://apply.workable.com)** | **[Senior AI Cloud Engineer](https://interviewchamp.ai/jobs/prominence-advisors-senior-ai-cloud-engineer-245751f91a?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote |  | Dec 23 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-29 23:47 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-30 06:53 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
