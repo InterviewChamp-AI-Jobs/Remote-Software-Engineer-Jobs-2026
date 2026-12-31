@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote software engineering roles, from employers' own career pages. **4,250 are live right now.** This list shows the newest 111 posted in the last 7 days and refreshes every few hours.
+Remote software engineering roles, from employers' own career pages. **4,244 are live right now.** This list shows the newest 106 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 4,250, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
+👉 **See all 4,244, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -141,12 +141,7 @@ Remote software engineering roles, from employers' own career pages. **4,250 are
 | **[Fieldguide](https://fieldguide.com)** | **[Senior or Staff Software Engineer, Agents (Financial Audit)](https://interviewchamp.ai/jobs/fieldguide-senior-or-staff-software-engineer-agents-financial-audit-6daae127-98b8-47fe-be58-baddbd373c49?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | San Francisco, CA (Remote) | Remote | $220k–$300k | Dec 24 |
 | **[TRM Labs](https://trmlabs.com)** | **[Senior Software Engineer, Full Stack \| Product Engineering](https://interviewchamp.ai/jobs/trm-labs-senior-software-engineer-full-stack-product-engineering-92d3b3fe-284b-4d68-890f-b5b26b64bd98?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote | $180k–$260k | Dec 24 |
 | **[Stanleygroup](https://jobs.lever.co/stanleygroup)** | **[Senior Electrical Engineer - Transmission](https://interviewchamp.ai/jobs/stanleygroup-senior-electrical-engineer-transmission-58d71004-9ba9-4294-a278-9a578d2dd47f?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote, US | Remote |  | Dec 24 |
-| **[Airwallex](https://airwallex.com)** | **[Senior Software Engineer, AI Tooling](https://interviewchamp.ai/jobs/airwallex-senior-software-engineer-ai-tooling-d943812b-edf6-4f92-bce3-1bbab2d8a480?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | US - San Francisco (Remote) | Remote | $200k–$250k | Dec 24 |
-| **[Samsara](https://samsara.com)** | **[Sr. Automation Engineer](https://interviewchamp.ai/jobs/samsara-sr-automation-engineer-8393895?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote - CA; San Francisco - SF9 | Remote | $130.9k–$260k | Dec 24 |
-| **[BRINC](https://brinc.io)** | **[Principal Embedded Software Engineer - Imaging &amp; Video](https://interviewchamp.ai/jobs/brinc-principal-embedded-software-engineer-imaging-video-83bbdf8a-8352-4c2c-8985-0d3f99d16970?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Seattle, WA (Remote) | Remote | $110k–$250k | Dec 24 |
-| **[Tailscale](https://job-boards.greenhouse.io/tailscale)** | **[Software Engineer, Infrastructure &amp; Tooling](https://interviewchamp.ai/jobs/tailscale-software-engineer-infrastructure-tooling-4766957005?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote (United States) | Remote | $163k–$204k | Dec 24 |
-| **[Rivian and Volkswagen Group Technologies](https://jobs.ashbyhq.com/rivianvw.tech)** | **[Staff Software Engineer, Privacy Engineering](https://interviewchamp.ai/jobs/rivianvw-tech-staff-software-engineer-privacy-engineering-cc12060b-fa7d-4874-88c4-e10297c450d3?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Irvine, California (Remote) | Remote | $190k–$260.3k | Dec 23 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-30 23:49 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-31 06:56 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
