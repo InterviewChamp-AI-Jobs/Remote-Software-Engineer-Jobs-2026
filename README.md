@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote software engineering roles, from employers' own career pages. **4,195 are live right now.** This list shows the newest 107 posted in the last 7 days and refreshes every few hours.
+Remote software engineering roles, from employers' own career pages. **4,198 are live right now.** This list shows the newest 108 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 4,195, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
+👉 **See all 4,198, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,12 +35,13 @@ Remote software engineering roles, from employers' own career pages. **4,195 are
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[BetterMoney](https://jobs.ashbyhq.com/bettermoney)** | **[Trading Systems Engineer](https://interviewchamp.ai/jobs/bettermoney-trading-systems-engineer-3b35aa9c-b3ba-46b2-93a4-970aad81ee09?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York City, Remote | Remote | $175k–$225k | Jan 1 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Member of Technical Staff, Design Engineer](https://interviewchamp.ai/jobs/clera-member-of-technical-staff-design-engineer-4f6bd795-38df-489c-8a10-2fd683a256b3?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote | $225k–$350k | Jan 1 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founding Engineer](https://interviewchamp.ai/jobs/clera-founding-engineer-5e80b5d8-016e-4939-88ea-679de047d37b?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York (Remote) | Remote | $200k–$400k | Jan 1 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Mobile Engineer](https://interviewchamp.ai/jobs/clera-senior-mobile-engineer-178fa73d-eb85-465c-8dc1-5c1178901c16?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | remote | Remote | $120k | Jan 1 |
 | **[GiveButter](https://givebutter.com)** | **[Senior Design Engineer](https://interviewchamp.ai/jobs/givebutter-senior-design-engineer-f652c79d-82c8-4b0b-a87e-710fd243a4d6?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote | Remote | $160k–$168k | Dec 31 |
 | **[ClickUp](https://clickup.com)** | **[Senior Solutions Engineer \| Commercial](https://interviewchamp.ai/jobs/clickup-senior-solutions-engineer-commercial-9d8d9598-1367-4626-877f-800440e0172d?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States - San Diego Office (Remote) | Remote | $160k–$210k | Dec 31 |
-| **[Dropbox](https://jobs.dropbox.com)** | **[Infrastructure Software Engineer, Fleet Automation](https://interviewchamp.ai/jobs/dropbox-infrastructure-software-engineer-fleet-automation-8522670?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote - US\: Select locations | Remote | $183.6k–$248.4k | Dec 31 |
+| **[Dropbox](https://jobs.dropbox.com)** | **[Infrastructure Software Engineer, Fleet Automation](https://interviewchamp.ai/jobs/dropbox-infrastructure-software-engineer-fleet-automation-8522670?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote - US\: Select locations | Remote | $189k–$255.6k | Dec 31 |
 | **[Granted](https://jobs.ashbyhq.com/granted)** | **[Agent Engineer](https://interviewchamp.ai/jobs/granted-agent-engineer-6eae41a4-f3a5-4649-bd4e-8052ee7506ea?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote - Continental US | Remote | $170k–$220k | Dec 31 |
 | **[Hudu](https://jobs.ashbyhq.com/hudu)** | **[DevOps Engineer](https://interviewchamp.ai/jobs/hudu-devops-engineer-042ca3d3-1826-44ab-bbec-d34514728eeb?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | United States (Remote) | Remote | $90k–$120k | Dec 31 |
 | **[Granted](https://jobs.ashbyhq.com/granted)** | **[Automation Engineer](https://interviewchamp.ai/jobs/granted-automation-engineer-808749cf-998f-4afc-9d08-3bbb449b50f3?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote - Continental US | Remote | $170k–$220k | Dec 31 |
@@ -145,4 +146,4 @@ Remote software engineering roles, from employers' own career pages. **4,195 are
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2027-01-01 17:37 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2027-01-01 23:53 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
