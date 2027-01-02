@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote software engineering roles, from employers' own career pages. **4,198 are live right now.** This list shows the newest 108 posted in the last 7 days and refreshes every few hours.
+Remote software engineering roles, from employers' own career pages. **4,196 are live right now.** This list shows the newest 109 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 4,198, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
+👉 **See all 4,196, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -115,6 +115,7 @@ Remote software engineering roles, from employers' own career pages. **4,198 are
 | **[Jama Software](https://www.jamasoftware.com)** | **[Marketing AI &amp; Automation Engineer](https://interviewchamp.ai/jobs/jamasoftware-marketing-ai-automation-engineer-8499371?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote - US | Remote |  | Dec 29 |
 | **[Servicerocket](https://jobs.lever.co/servicerocket)** | **[Docker Support Engineer](https://interviewchamp.ai/jobs/servicerocket-docker-support-engineer-6d3dc5d7-ffdd-4e99-83f2-eed66c754a0f?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote (US), United States | Remote |  | Dec 29 |
 | **[Eon](https://job-boards.eu.greenhouse.io)** | **[Software Engineer, GTM AI Systems](https://interviewchamp.ai/jobs/eonio-software-engineer-gtm-ai-systems-5054474101?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | NYC or remote | Remote | $170k–$300k | Dec 29 |
+| **[Karman Space &amp; Defense](https://job-boards.greenhouse.io/karmanspacedefense)** | **[Senior/Principal Enterprise Strategic Sourcing Manager - IT Software &amp; Hardware](https://interviewchamp.ai/jobs/karmanspacedefense-senior-principal-enterprise-strategic-sourcing-manager-it-software-hardware-4571069009?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Remote, United States | Remote |  | Dec 29 |
 | **[Airwallex](https://airwallex.com)** | **[Senior Software Engineer, Growth](https://interviewchamp.ai/jobs/airwallex-senior-software-engineer-growth-6e884138-9e2b-441d-864f-a57945fdea4e?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | US - San Francisco (Remote) | Remote | $158k–$225k | Dec 29 |
 | **[Adaption Labs](https://jobs.ashbyhq.com/adaption)** | **[Infrastructure Engineer](https://interviewchamp.ai/jobs/adaption-infrastructure-engineer-eb63a580-031e-42e1-b22c-9bb409e66e5b?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | Bay Area (Remote) | Remote |  | Dec 29 |
 | **[Salesforce](https://salesforce.wd12.myworkdayjobs.com)** | **[Qualified Senior Solution Engineer](https://interviewchamp.ai/jobs/salesforce-wd12-myworkdayjobs-com-salesforce-external-career-site-qualified-senior-solution-engineer-jr343815?utm_source=github&utm_medium=referral&utm_campaign=remote_software_engineer_jobs)** | New York - New York City Metro - Remote | Remote | $89k–$180.3k | Dec 29 |
@@ -146,4 +147,4 @@ Remote software engineering roles, from employers' own career pages. **4,198 are
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2027-01-01 23:53 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2027-01-02 06:51 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
